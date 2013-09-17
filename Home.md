@@ -1,5 +1,10 @@
-[Konfiguracja](https://github.com/maciek123/pyage/wiki/Konfiguracja)
+Pyage is agent-based platform for running evolutionary computations, written in python.
 
-[Wstrzykiwanie zależności](https://github.com/maciek123/pyage/wiki/Wstrzykiwanie-zale%C5%BCno%C5%9Bci)
+## Installation and running
 
-[Lista problemów](https://github.com/maciek123/pyage/wiki/Otwarte-probemy)
+Pyage is hosted on [pypi](https://pypi.python.org/pypi/pyage), so you can install it using easy_install or pypi command-line tool.
+
+Verify your installation with:
+`python -m pyage.core.bootstrap pyage.conf.test_conf` It should run an example config built into pyage. Inspect pyage logfile for any errors.
+
+
