@@ -7,6 +7,8 @@ Pyage is hosted on [pypi](https://pypi.python.org/pypi/pyage), so you can instal
 Verify your installation with:
 `python -m pyage.core.bootstrap pyage.conf.test_conf` It should run an example config built into pyage. Inspect pyage logfile for any errors.
 
+To run EMAS, use `pyage.conf.femas_single` as the parameter, but make sure to set `AGENTS` environment variable to indicate how many aggregate-agents (islands) you want to run.
+
 
 ### Running your own configuration
 
