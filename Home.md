@@ -8,3 +8,9 @@ Verify your installation with:
 `python -m pyage.core.bootstrap pyage.conf.test_conf` It should run an example config built into pyage. Inspect pyage logfile for any errors.
 
 
+### Running your own configuration
+
+Configuration module can be located anywhere in your system, so you can write your own config files. Config module should be visible on PYTHONPATH, and passed as argument to pyage.core.bootstrap (see above example).
+
+To create your own configuration, you should start with copy of one of [built-in configuration sets](https://github.com/maciek123/pyage/tree/master/pyage/conf), then you can play with parameters.
+
