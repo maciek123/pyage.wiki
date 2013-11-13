@@ -91,3 +91,15 @@ class SmsStatistics(Statistics):
 
 and then our new sms statistics module can be use in configuration file: 
 `stats = SmsStatistics`
+
+
+### Running on many machines
+
+Pyage can be run in distributed mode. It can be done in following steps:
+* make sure all machines can open connection to each other (no blocking iptables etc.)
+* on one of the machines run Pyro nameserver: `python -Wignore -m Pyro4.naming -n IP` IP should be replaced with actual IP address of this machine. We will refer to it as NS_IP.
+* on all machines:
+ 1. set NS_HOSTNAME env. variable to value of NS_IP (ip of nameserver)
+ 2. set PYRO_HOST variable to ip of current machine
+ 3. Make sure to use `migration = PyroMigration` in your cofig module
+ 4. Run it as always: `python -m pyage.core.bootstrap CONF` replacing conf with your config module
