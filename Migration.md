@@ -15,3 +15,5 @@ Migrating agent from one island to other, located on other node is achieved by i
 [Pyro nameserver](http://pythonhosted.org/Pyro4/nameserver.html#nameserver-nameserver) is a registry of all available computing islands and their addresses. Every island registers itself in the nameserver at startup of the node, and deregisters at shutdown. 
 
 To be able to locate nameserver, every Pyage node requires nameserver address to be given as a part of the configuration (usually as environmental variable). 
+
+This approach makes migrating an agent very simple. The migration component contacts nameserver to get list of available locations for the agent to migrate to. Then remotely invokes **add_agent** method of chosen island to migrate the agent.
