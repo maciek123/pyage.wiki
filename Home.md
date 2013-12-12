@@ -108,7 +108,6 @@ Pyage can be run in distributed mode. It can be done in following steps:
 Example configuration for running EMAS in distributed mode:
 ```python
 # coding=utf-8
-import logging
 import os
 import Pyro4
 
