@@ -150,3 +150,5 @@ daemon = lambda: pyro_daemon
 
 stats = TimeStatistics
 ```
+
+To learn implementaion details of migrating agents while running in distributed mode, read [Migration](https://github.com/maciek123/pyage/wiki/Migration) page.
