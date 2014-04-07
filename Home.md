@@ -2,6 +2,8 @@ Pyage is agent-based platform for running evolutionary computations, written in 
 
 ## Installation and running
 
+Pyage runs on Python 2.X.
+
 Pyage is hosted on [pypi](https://pypi.python.org/pypi/pyage), so you can install it using easy_install or pip command-line tool.
 You should also install Pyro4 to allow running in distributed mode, currently version 4.17 is required.
 ```
