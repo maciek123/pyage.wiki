@@ -34,7 +34,7 @@ class DeJongEvaluation(Operator):
         return x ** 2 + y ** 2
 ```
 
-For more example operators source code, browse the[repository](https://github.com/maciek123/pyage/tree/master/pyage/solutions/evolution).
+For more example operators source code, browse the [repository](https://github.com/maciek123/pyage/tree/master/pyage/solutions/evolution).
 
 
 Once you have your genotype and operators ready, you can use them in your computation by putting in Pyage configuration files
