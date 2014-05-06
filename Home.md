@@ -69,3 +69,10 @@ stats = StepStatistics
 Parameters you may want to change:
 - **agents_count** is the number of islands
 - **float_emas_initializer(40, energy=100, size=50, lowerbound=-10, upperbound=10)** determines initial configuration inside every islands: 40 is size of the genotype, energy is initial value of agents energy, size is equal to number of agents initially placed on each island, and last two parameters denote range for random initial values into genotypes
+
+# Further reading
+
+* [How to solve custom problems using Pyage](https://github.com/maciek123/pyage/wiki/How-to-solve-custom-problems-using-Pyage)
+* [Implementing your own components](https://github.com/maciek123/pyage/wiki/Implementing-your-own-components)
+* [Extending Pyage with new agents](https://github.com/maciek123/pyage/wiki/Extending-Pyage-with-new-agents)
+* [Running Pyage in distributed mode](https://github.com/maciek123/pyage/wiki/Running-Pyage-in-distributed-mode)
